@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="m1rbKPONyroC9dyxqFsb">
+    <mxGraphModel dx="1068" dy="487" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VuJYnjD6c54sVxwRklF8-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="90" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="VuJYnjD6c54sVxwRklF8-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="student" vertex="1">
+          <mxGeometry height="30" width="135" x="37.5" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="VuJYnjD6c54sVxwRklF8-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="370" width="230" x="230" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="VuJYnjD6c54sVxwRklF8-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Course" vertex="1">
+          <mxGeometry height="80" width="120" x="270" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="VuJYnjD6c54sVxwRklF8-7" edge="1" parent="1" source="VuJYnjD6c54sVxwRklF8-2" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="160" y="500" as="sourcePoint" />
+            <mxPoint x="280" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VWAo8xLv-bNtpVGteFeN-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Register Course" vertex="1">
+          <mxGeometry height="30" width="150" x="270" y="370" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
